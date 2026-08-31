@@ -1,0 +1,51 @@
+h4 {
+    font-family: Arial;
+    color: rgb(26, 4, 4);
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+ol{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    color: brown;
+}
+
+ul{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    color: beige;
+}
+.paragraf{
+    font-size: 24px;
+    font-weight: bold;
+    font-family: helvetica;
+    color: rgb(5, 18, 18);
+    text-align: center;
+}
+
+
+#teks{
+    font-size: 18px;
+    text-decoration: underline;
+    color: rgb(14, 20, 20);
+    text-align: right;
+}
+
+
+.gambar{
+    width: 10%;
+    height: auto;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 15px;
+    
+}
+
+.gambar:hover{
+    width: 15%;
+    height: auto;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 15px;
+    border-color: aqua;
+    
+}
