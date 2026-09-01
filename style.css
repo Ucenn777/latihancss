@@ -1,51 +1,132 @@
-h4 {
-    font-family: Arial;
-    color: rgb(26, 4, 4);
-    font-size: 30px;
-    text-decoration: underline;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4e7d0;
+    color: #1d1d1d;
 }
 
-ol{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 14px;
-    color: brown;
+.header {
+    background: #5c2d18;
+    padding: 15px 0;
 }
 
-ul{
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 14px;
-    color: beige;
+.nav {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
 }
-.paragraf{
-    font-size: 24px;
+
+.nav a {
+    color: white;
+    text-decoration: none;
     font-weight: bold;
-    font-family: helvetica;
-    color: rgb(5, 18, 18);
+}
+
+.container {
+    width: 90%;
+    margin: 30px auto;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #2b180f;
+    transition: color 0.3s ease;
+}
+
+.judul-gambar {
     text-align: center;
 }
 
+.judul-gambar:hover h1 {
+    color: #d97706;
+}
 
-#teks{
+p {
     font-size: 18px;
-    text-decoration: underline;
-    color: rgb(14, 20, 20);
-    text-align: right;
+    text-align: center;
 }
 
-
-.gambar{
-    width: 10%;
-    height: auto;
-    border: 2px solid rgb(0, 0, 0);
-    border-radius: 15px;
-    
+.gambar-box {
+    text-align: center;
+    margin: 25px 0;
 }
 
-.gambar:hover{
-    width: 15%;
+.gambar-zoom-wrap {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.gambar {
+    width: 300px;
     height: auto;
-    border: 2px solid rgb(0, 0, 0);
+    border: 2px solid #000;
     border-radius: 15px;
-    border-color: aqua;
-    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: zoom-in;
+}
+
+.gambar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.gambar.besar {
+    width: 420px;
+    display: block;
+    margin: 0 auto 25px;
+}
+
+.navigasi {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b15d31;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 10px 8px 0;
+}
+
+.btn-second {
+    background: #6e3c28;
+}
+
+.card {
+    border: 1px solid #d7b38b;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+}
+
+.bahan-card {
+    background: #fff3d4;
+}
+
+.alat-card {
+    background: #eaf7e8;
+}
+
+.resep-card {
+    background: #fce8e8;
+}
+
+.card h2 {
+    color: #5a2d18;
+}
+
+.card ul,
+.card ol {
+    line-height: 1.8;
+}
+
+.resep-wrap {
+    padding-bottom: 30px;
 }
